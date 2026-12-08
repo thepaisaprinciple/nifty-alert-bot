@@ -1,17 +1,17 @@
 {
   "NIFTY50": {
     "highest_threshold_triggered": 0,
-    "last_price": 25935.35,
-    "last_updated": "2026-12-08T15:48:55.584118+00:00"
+    "last_price": 25921.2,
+    "last_updated": "2026-12-08T18:53:44.026674+00:00"
   },
   "MIDCAP150": {
     "highest_threshold_triggered": 10,
-    "last_price": 22980.35,
-    "last_updated": "2026-12-08T15:48:55.845653+00:00"
+    "last_price": 22811.05,
+    "last_updated": "2026-12-08T18:53:44.151909+00:00"
   },
   "SMALLCAP250": {
     "highest_threshold_triggered": 10,
-    "last_price": 182.66,
-    "last_updated": "2026-12-08T15:48:56.020548+00:00"
+    "last_price": 182.33,
+    "last_updated": "2026-12-08T18:53:44.297060+00:00"
   }
 }
